@@ -1,0 +1,16 @@
+table {
+    border-collapse: collapse;
+    width: 480px;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+.ten-sp {
+    cursor: pointer;
+    color: #0044cc;
+}
